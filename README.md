@@ -1,16 +1,30 @@
-# humg_ai_chat_app
+# HUMG AI Chatbot Mobile App (NCKH)
 
-AI Chat App for HUMG
+A cross-platform mobile application built with **Flutter (Dart)** that integrates an AI-powered chatbot to assist students and users of **Hanoi University of Mining and Geology (HUMG)** with instant information lookup and interactive Q&A.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 👨‍💻 My Role & Contributions
+* **Mobile Client Development:** Designed and implemented the responsive cross-platform UI/UX for Android and iOS using **Flutter & Dart**.
+* **API Integration (`ChatbotService`):** Built the service layer to connect the mobile client with the external AI backend/API, handling asynchronous requests, JSON parsing, loading states, and error handling.
+* **Chat Experience:** Implemented real-time message rendering, conversation flow management, and clean visual formatting for user prompts and bot responses.
 
-A few resources to get you started if this is your first Flutter project:
+*(Note: The underlying AI model/backend service was developed by a teammate; my primary responsibility focused on mobile client architecture and API integration.)*
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+* **Framework:** Flutter
+* **Language:** Dart
+* **Architecture & Integration:** RESTful API / AI Service Integration, Asynchronous State Management
+* **Supported Platforms:** Android, iOS
+
+---
+
+## 📂 Project Structure
+```text
+├── android/          # Android native build configuration
+├── ios/              # iOS native build configuration
+├── assets/           # App icons, images, and static resources
+├── lib/              # Core Dart source code (UI screens, models, API services)
+└── test/             # Widget and unit tests
